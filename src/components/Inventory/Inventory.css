@@ -1,0 +1,10 @@
+/* src/components/Inventory/Inventory.css */
+.low-stock {
+  color: #f44336;
+  font-weight: 500;
+}
+
+.in-stock {
+  color: #4CAF50;
+  font-weight: 500;
+}

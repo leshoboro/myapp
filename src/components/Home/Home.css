@@ -1,0 +1,33 @@
+/* src/components/Home/Home.css */
+.home {
+  padding: 20px;
+}
+
+.home h1 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.home p {
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.recent-activity {
+  margin-top: 30px;
+}
+
+.recent-activity table {
+  width: 100%;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .home {
+    padding: 15px;
+  }
+  
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}

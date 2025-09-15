@@ -1,0 +1,30 @@
+/* src/components/Header/Header.css */
+.header {
+  background-color: #4CAF50;
+  color: white;
+  padding: 15px 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 24px;
+  flex-grow: 1;
+  text-align: center;
+}
+
+/* Media query for mobile */
+@media (max-width: 768px) {
+  .header {
+    padding: 10px 15px;
+  }
+  
+  .header h1 {
+    font-size: 20px;
+    margin-left: 40px; /* Make space for hamburger button */
+  }
+}

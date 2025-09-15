@@ -1,0 +1,343 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Ergonomic Office Chair",
+      "category": "Furniture",
+      "price": 249.99,
+      "cost": 149.99,
+      "stock": 15,
+      "lowStockThreshold": 5,
+      "sku": "CHAIR-ERG-001",
+      "description": "Premium ergonomic chair with lumbar support and adjustable height",
+      "supplier": "Office Comfort Inc.",
+      "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=300",
+      "createdAt": "2023-01-15"
+    },
+    {
+      "id": 2,
+      "name": "LED Desk Lamp",
+      "category": "Lighting",
+      "price": 59.99,
+      "cost": 29.99,
+      "stock": 42,
+      "lowStockThreshold": 10,
+      "sku": "LAMP-LED-002",
+      "description": "Adjustable LED lamp with 5 brightness levels and USB charging port",
+      "supplier": "Bright Solutions",
+      "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300",
+      "createdAt": "2023-02-20"
+    },
+    {
+      "id": 3,
+      "name": "Wooden Bookshelf",
+      "category": "Furniture",
+      "price": 189.99,
+      "cost": 99.99,
+      "stock": 8,
+      "lowStockThreshold": 5,
+      "sku": "SHELF-WDN-003",
+      "description": "5-shelf wooden bookcase with adjustable shelves and modern design",
+      "supplier": "Woodcraft Furniture",
+      "image": "https://images.unsplash.com/photo-1593081891731-fda40a4c8113?w=300",
+      "createdAt": "2023-03-10"
+    },
+    {
+      "id": 4,
+      "name": "Gaming Desk",
+      "category": "Furniture",
+      "price": 349.99,
+      "cost": 199.99,
+      "stock": 12,
+      "lowStockThreshold": 5,
+      "sku": "DESK-GAM-004",
+      "description": "Large gaming desk with cable management and RGB lighting",
+      "supplier": "Gamer Gear Co.",
+      "image": "https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=300",
+      "createdAt": "2023-04-05"
+    },
+    {
+      "id": 5,
+      "name": "Desk Organizer Set",
+      "category": "Accessories",
+      "price": 34.99,
+      "cost": 17.49,
+      "stock": 87,
+      "lowStockThreshold": 20,
+      "sku": "ORGANIZER-005",
+      "description": "6-piece desk organizer set with pen holder, tray, and file organizer",
+      "supplier": "Office Essentials Ltd.",
+      "image": "https://images.unsplash.com/photo-1581338834647-b0fb40704e21?w=300",
+      "createdAt": "2023-01-30"
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "Sarah Johnson",
+      "email": "sarah.johnson@example.com",
+      "phone": "(555) 123-4567",
+      "address": "123 Main St, Seattle, WA 98101",
+      "orders": 8,
+      "totalSpent": 1849.50,
+      "joinDate": "2022-03-15",
+      "status": "Active",
+      "notes": "Prefers email communication"
+    },
+    {
+      "id": 2,
+      "name": "Michael Chen",
+      "email": "michael.chen@example.com",
+      "phone": "(555) 234-5678",
+      "address": "456 Oak Ave, San Francisco, CA 94102",
+      "orders": 12,
+      "totalSpent": 3249.99,
+      "joinDate": "2021-11-08",
+      "status": "Premium",
+      "notes": "Corporate client - bulk orders"
+    },
+    {
+      "id": 3,
+      "name": "Emily Rodriguez",
+      "email": "emily.rodriguez@example.com",
+      "phone": "(555) 345-6789",
+      "address": "789 Pine Rd, Austin, TX 73301",
+      "orders": 5,
+      "totalSpent": 899.99,
+      "joinDate": "2023-01-20",
+      "status": "Active",
+      "notes": "New customer - referred by friend"
+    },
+    {
+      "id": 4,
+      "name": "David Wilson",
+      "email": "david.wilson@example.com",
+      "phone": "(555) 456-7890",
+      "address": "321 Elm St, Boston, MA 02108",
+      "orders": 21,
+      "totalSpent": 5249.75,
+      "joinDate": "2020-07-12",
+      "status": "VIP",
+      "notes": "Loyal customer - sends referrals"
+    },
+    {
+      "id": 5,
+      "name": "Jessica Thompson",
+      "email": "jessica.thompson@example.com",
+      "phone": "(555) 567-8901",
+      "address": "654 Maple Dr, Chicago, IL 60601",
+      "orders": 3,
+      "totalSpent": 549.99,
+      "joinDate": "2023-05-30",
+      "status": "New",
+      "notes": "Recently moved to area"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1001,
+      "customerId": 1,
+      "customerName": "Sarah Johnson",
+      "products": [
+        { "productId": 1, "name": "Ergonomic Office Chair", "quantity": 1, "price": 249.99 }
+      ],
+      "totalAmount": 249.99,
+      "date": "2023-06-15",
+      "status": "Completed",
+      "paymentMethod": "Credit Card",
+      "shippingAddress": "123 Main St, Seattle, WA 98101"
+    },
+    {
+      "id": 1002,
+      "customerId": 2,
+      "customerName": "Michael Chen",
+      "products": [
+        { "productId": 2, "name": "LED Desk Lamp", "quantity": 2, "price": 59.99 }
+      ],
+      "totalAmount": 119.98,
+      "date": "2023-06-14",
+      "status": "Completed",
+      "paymentMethod": "PayPal",
+      "shippingAddress": "456 Oak Ave, San Francisco, CA 94102"
+    },
+    {
+      "id": 1003,
+      "customerId": 3,
+      "customerName": "Emily Rodriguez",
+      "products": [
+        { "productId": 3, "name": "Wooden Bookshelf", "quantity": 1, "price": 189.99 }
+      ],
+      "totalAmount": 189.99,
+      "date": "2023-06-14",
+      "status": "Shipped",
+      "paymentMethod": "Credit Card",
+      "shippingAddress": "789 Pine Rd, Austin, TX 73301"
+    },
+    {
+      "id": 1004,
+      "customerId": 4,
+      "customerName": "David Wilson",
+      "products": [
+        { "productId": 4, "name": "Gaming Desk", "quantity": 1, "price": 349.99 }
+      ],
+      "totalAmount": 349.99,
+      "date": "2023-06-13",
+      "status": "Processing",
+      "paymentMethod": "Bank Transfer",
+      "shippingAddress": "321 Elm St, Boston, MA 02108"
+    },
+    {
+      "id": 1005,
+      "customerId": 5,
+      "customerName": "Jessica Thompson",
+      "products": [
+        { "productId": 5, "name": "Desk Organizer Set", "quantity": 3, "price": 34.99 }
+      ],
+      "totalAmount": 104.97,
+      "date": "2023-06-12",
+      "status": "Completed",
+      "paymentMethod": "Credit Card",
+      "shippingAddress": "654 Maple Dr, Chicago, IL 60601"
+    }
+  ],
+  "suppliers": [
+    {
+      "id": 1,
+      "name": "Office Comfort Inc.",
+      "contact": "John Smith",
+      "email": "john@officecomfort.com",
+      "phone": "(800) 555-1234",
+      "address": "100 Furniture Ave, Detroit, MI 48201",
+      "productsSupplied": ["Chairs", "Desks", "Furniture"],
+      "rating": 4.8
+    },
+    {
+      "id": 2,
+      "name": "Bright Solutions",
+      "contact": "Maria Garcia",
+      "email": "maria@brightsolutions.com",
+      "phone": "(800) 555-2345",
+      "address": "200 Lighting Blvd, Los Angeles, CA 90001",
+      "productsSupplied": ["Lamps", "Lighting", "Smart Home"],
+      "rating": 4.5
+    },
+    {
+      "id": 3,
+      "name": "Woodcraft Furniture",
+      "contact": "Robert Johnson",
+      "email": "robert@woodcraft.com",
+      "phone": "(800) 555-3456",
+      "address": "300 Woodworks Rd, Portland, OR 97201",
+      "productsSupplied": ["Bookshelves", "Tables", "Wood Furniture"],
+      "rating": 4.9
+    },
+    {
+      "id": 4,
+      "name": "Gamer Gear Co.",
+      "contact": "Lisa Wong",
+      "email": "lisa@gamergear.com",
+      "phone": "(800) 555-4567",
+      "address": "400 Tech Park, Austin, TX 73301",
+      "productsSupplied": ["Gaming Desks", "Chairs", "Accessories"],
+      "rating": 4.7
+    },
+    {
+      "id": 5,
+      "name": "Office Essentials Ltd.",
+      "contact": "James Wilson",
+      "email": "james@officeessentials.com",
+      "phone": "(800) 555-5678",
+      "address": "500 Supply St, Chicago, IL 60601",
+      "productsSupplied": ["Organizers", "Stationery", "Office Supplies"],
+      "rating": 4.6
+    }
+  ],
+  "employees": [
+    {
+      "id": 1,
+      "name": "Jennifer Martinez",
+      "position": "Sales Manager",
+      "email": "jennifer@homesales.com",
+      "phone": "ext. 101",
+      "department": "Sales",
+      "hireDate": "2021-03-15",
+      "salary": 65000
+    },
+    {
+      "id": 2,
+      "name": "Thomas Anderson",
+      "position": "Inventory Specialist",
+      "email": "thomas@homesales.com",
+      "phone": "ext. 102",
+      "department": "Operations",
+      "hireDate": "2022-06-20",
+      "salary": 52000
+    },
+    {
+      "id": 3,
+      "name": "Rachel Kim",
+      "position": "Customer Service",
+      "email": "rachel@homesales.com",
+      "phone": "ext. 103",
+      "department": "Customer Support",
+      "hireDate": "2023-01-10",
+      "salary": 48000
+    },
+    {
+      "id": 4,
+      "name": "Daniel Brown",
+      "position": "IT Specialist",
+      "email": "daniel@homesales.com",
+      "phone": "ext. 104",
+      "department": "IT",
+      "hireDate": "2020-11-05",
+      "salary": 62000
+    },
+    {
+      "id": 5,
+      "name": "Amanda Wilson",
+      "position": "Marketing Coordinator",
+      "email": "amanda@homesales.com",
+      "phone": "ext. 105",
+      "department": "Marketing",
+      "hireDate": "2022-09-12",
+      "salary": 55000
+    }
+  ],
+  "reports": {
+    "salesSummary": {
+      "today": 1024.92,
+      "thisWeek": 5248.75,
+      "thisMonth": 21895.40,
+      "thisYear": 125847.30
+    },
+    "topProducts": [
+      { "name": "Ergonomic Office Chair", "sales": 42, "revenue": 10499.58 },
+      { "name": "LED Desk Lamp", "sales": 87, "revenue": 5219.13 },
+      { "name": "Desk Organizer Set", "sales": 125, "revenue": 4373.75 },
+      { "name": "Wooden Bookshelf", "sales": 28, "revenue": 5319.72 },
+      { "name": "Gaming Desk", "sales": 19, "revenue": 6649.81 }
+    ],
+    "customerMetrics": {
+      "totalCustomers": 158,
+      "newThisMonth": 24,
+      "returningCustomers": 68,
+      "averageOrderValue": 187.50
+    },
+    "inventoryValue": {
+      "totalValue": 48750.85,
+      "lowStockItems": 3,
+      "outOfStockItems": 1,
+      "inventoryTurnover": 2.8
+    }
+  },
+  "settings": {
+    "companyName": "Home Sales Inversy Products",
+    "address": "123 Business Blvd, New York, NY 10001",
+    "phone": "(800) 555-7890",
+    "email": "info@homesales.com",
+    "taxRate": 8.5,
+    "shippingCost": 19.99,
+    "freeShippingThreshold": 199.99
+  }
+}
