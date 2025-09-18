@@ -2,7 +2,7 @@
 import React, { useState, useEffect } from 'react';
 import Header from './components/Header/Header';
 import NavBar from './components/NavBar/NavBar';
-import HamburgerMenu from './components/HamburgerMenu/HamburgerMenu'; // Make sure this import is correct
+import HamburgerMenu from './components/HamburgerMenu/HamburgerMenu'; 
 import Home from './components/Home/Home';
 import Products from './components/Products/Products';
 import Customers from './components/Customers/Customers';
